@@ -1,0 +1,541 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.upper-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: royalblue;
+    color: white;
+}
+
+.upper-header a {
+    color: white;
+}
+
+.navbar {
+    font-size: x-large;
+    cursor: pointer;
+}
+
+.navbar:hover {
+    color: royalblue;
+}
+
+nav {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+    background-color: whitesmoke;
+}
+
+.primary-btn {
+    background-color: blue;
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    color: white;
+    border-radius: 12px;
+
+    &:hover {
+        background-color: rgb(109, 146, 255);
+        color: whitesmoke;
+    }
+}
+
+.btnnav {
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 10px;
+    background-color: rgb(109, 146, 255);
+}
+
+.btnnav:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+.hero {
+    background-image: url(hero1.jpeg);
+    background-size: auto;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.heroWrapper {
+    display: flex;
+    width: 100%;
+    max-width: 95%;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: start;
+}
+
+.content h1 {
+    font-size: 60px;
+}
+
+.content h1:nth-child(2) {
+    color: blue;
+}
+
+.content p {
+    font-size: 24px;
+}
+
+.hr-wrapper-img {
+
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 50%;
+    width: 40%;
+    height: 100%;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.hr-wrapper-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.mainparent {
+    background-image: url(./hero.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.cardparent {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+}
+
+.card {
+    background: transparent;
+    border-radius: 30px;
+    padding: 40px;
+    width: 25%;
+    height: 40%;
+
+    &:hover {
+        border: solid blue 2px;
+    }
+}
+
+.card a {
+    text-decoration: none;
+    font-size: larger;
+    font-weight: 600;
+}
+
+.card2 {
+    background: transparent;
+    border-radius: 30px;
+    padding: 40px;
+    width: 27%;
+    height: 40%;
+
+    &:hover {
+        border: solid greenyellow 2px;
+    }
+}
+
+.card2 a {
+    text-decoration: none;
+    font-size: larger;
+    color: green;
+    font-weight: 600;
+}
+
+.card3 {
+    background: transparent;
+    border-radius: 30px;
+    padding: 10px;
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    &:hover {
+        border: solid brown 2px;
+    }
+}
+
+.card3 a {
+    font-size: larger;
+    font-weight: 600;
+    color: red;
+    text-decoration: none;
+
+}
+
+.course-header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-header {
+    font-size: larger;
+    font-weight: 600;
+    padding: 25px 40px;
+    width: 70%;
+    text-align: center;
+}
+
+.course-header p {
+    font-size: small;
+    font-weight: 600;
+}
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+    padding: 20px;
+}
+
+.btnview {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: medium;
+    background-color: rgb(36, 72, 233);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    height: 40px;
+    width: 18%;
+
+    &:hover {
+        background-color: rgb(109, 146, 255);
+        color: whitesmoke;
+    }
+}
+
+.text-img {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.sec2content {
+    width: 60%;
+    font-size: larger;
+}
+
+.sec2content h1 {
+    margin-bottom: 50px;
+}
+
+.aboutus {
+    padding: 10px;
+    width: 220px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+    background-color: royalblue;
+    font-size: large;
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 70px;
+
+    &:hover {
+        background-color: rgb(109, 146, 255);
+        color: whitesmoke;
+    }
+}
+
+.sectionAboutus {
+    background-image: url(./hero4.jpeg);
+    background-repeat: no-repeat;
+    background-position: cover;
+    background-size: cover;
+}
+
+.contant {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+
+}
+
+.contant h1 {
+    font-weight: 800;
+    /* font-size: xx-large;  */
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.contant p {
+    color: gray;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 50%;
+    height: 30px;
+    padding: 20px;
+    font-size: larger;
+    font-weight: 700;
+    outline: none;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input:hover::placeholder {
+    color: blue;
+}
+
+
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+
+/* This is footer */
+
+
+
+.first {
+    /* width: 300px;
+    height: 300px; */
+    flex: 1;
+    border: 2px solid black;
+}
+
+.last {
+    flex: 1;
+}
+
+li {
+    list-style-type: none;
+}
+
+ul {
+    list-style: none;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    flex-direction: column;
+
+}
+
+.ftwrapper {
+    padding: 40px 0px;
+    display: flex;
+    width: 100%;
+    max-width: 90%;
+    align-items: start;
+    gap: 50px;
+
+    justify-content: space-between;
+}
+
+.ftwrapper ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* This is  footer  Section  */
+
+
+@media screen and (max-width:600px) {
+    .first {
+
+        height: 100%;
+        width: 105%;
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    .ftwrapper {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* this is hero section */
+
+@media screen and (max-width:600px) {
+    .upper-header {
+        background-color: royalblue;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+}
+
+
+@media screen and (max-width:600px) {
+    nav {
+        display: flex;
+        flex-direction: column;
+        background-image: url(https://cdn.pixabay.com/photo/2015/10/01/21/57/wallpaper-967837_1280.jpg);
+        color: aliceblue;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .hero {
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYHBGYCr-8G6M2JWKIG8hdPvi8hglGRqz8_Q&s);
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .heroWrapper {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+        gap: 50px;
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .heroWrapper .hr-wrapper-img {
+        width: 80%;
+        height: 50%;
+        background-color: whitesmoke;
+    }
+
+}
+
+
+
+
+/* this is card  section */
+
+@media screen and (max-width:600px) {
+    .mainparent {
+        background-image: url(./img\ 1.jpg);
+    }
+}
+
+@media screen and (max-width:600px) {
+    .course-header-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+
+    }
+}
+
+@media screen and (max-width:600px) {
+    .cardparent {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 10px;
+    }
+
+}
+
+
+@media screen and (max-width:600px) {
+    .card {
+        width: 80%;
+        border: 0.5px solid gray;
+
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .card2 {
+        width: 80%;
+        border: 0.5px solid gray;
+
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .card3 {
+        padding: 40px;
+        width: 80%;
+        border: 0.5px solid gray;
+    }
+
+}
+
+@media screen and (max-width:600px) {
+    .parent {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+/* this is button section */
+
+@media screen and (max-width:600px) {
+    .btnview {
+        height: 50%;
+        width: 50%;
+    }
+}
+
+/* This is about section  */
+
+@media screen and (max-width:600px) {
+    .text-img {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}
